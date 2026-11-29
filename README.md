@@ -1,12 +1,12 @@
-# Whiteout Survival Bot for PC: QuorBots
+# Whiteout Survival Bot for PC by QuorBots
 
 QuorBots plays Whiteout Survival (WOS) for you on your PC, on unlimited accounts: every free march gathers, the Furnace and every building upgrade, troops train and heal in batches, Intel missions and beasts are hunted within a stamina budget, and the alliance, heroes, pets and every free reward are taken care of. Free to try.
 
-> This repository is the documentation of QuorBots for Whiteout Survival: every action, how to set it up, the guides and the common questions. QuorBots is a Windows app and is not open source, so there is no code here. Download it from [quorbots.com](https://quorbots.com/download/).
+> This repository holds the documentation for QuorBots' Whiteout Survival bot: every action, the setup, guides and common questions. QuorBots is a Windows app and is not open source, so there is no code here. Download it from [quorbots.com](https://quorbots.com/download/).
 
 [![QuorBots playing Whiteout Survival on four accounts at once](https://i.ytimg.com/vi/FOma7yZnKlI/hqdefault.jpg)](https://www.youtube.com/watch?v=FOma7yZnKlI)
 
-*QuorBots playing Whiteout Survival on four accounts at once* (video)
+*Video: QuorBots playing Whiteout Survival on four accounts at once.*
 
 ## What it does
 
@@ -52,7 +52,7 @@ Tick the ones you want on each account. QuorBots works through them, then moves 
 1. Download QuorBots from [quorbots.com/download](https://quorbots.com/download/), for Windows 10 or 11 (64-bit). It is free to try: every action for 3 days, then the free version for good, with no key and no card.
 2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Whiteout Survival on each.
 3. Sign in to Whiteout Survival once in each emulator.
-4. Add an account for each one on QuorBots' Accounts page, tick its actions in the Editor, and press Start.
+4. On QuorBots' Accounts page, add each of your accounts, tick the actions you want in its Editor, and press Start.
 
 The full setup for Whiteout Survival is in [docs/setup.md](docs/setup.md).
 
@@ -73,7 +73,7 @@ The full setup for Whiteout Survival is in [docs/setup.md](docs/setup.md).
 
 - Whiteout Survival bot page: [quorbots.com/whiteout-survival-bot/](https://quorbots.com/whiteout-survival-bot/)
 - Download: [quorbots.com/download](https://quorbots.com/download/)
-- Pricing: [quorbots.com/pricing](https://quorbots.com/pricing/): one key plays every game, on unlimited accounts
+- Pricing: [quorbots.com/pricing](https://quorbots.com/pricing/) (one key plays every game, on unlimited accounts)
 - Support: [support@quorbots.com](mailto:support@quorbots.com)
 
 ---
