@@ -26,19 +26,19 @@ Yes. Type the codes into Gift Codes, exactly as published, and copy the setup to
 
 ## How do I set up the Whiteout Survival bot on my PC?
 
-Install MuMu Player and QuorBots, and start the free trial. QuorBots' Install page makes a MuMu instance and puts Whiteout Survival on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. A new Whiteout Survival character has to be made on a phone first; once made, it plays in MuMu Player as normal. [The setup section](setup.md) has every step.
+Install MuMu Player (or LDPlayer) and QuorBots, and start the free trial. QuorBots' Install page makes an emulator and puts Whiteout Survival on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. A new Whiteout Survival character has to be made on a phone first; once made, it plays in MuMu Player or LDPlayer as normal. [The setup section](setup.md) has every step.
 
 ## Is QuorBots a Discord bot?
 
-No. A Discord bot for Whiteout Survival posts reminders, gift codes and calculators in a Discord server. QuorBots plays Whiteout Survival itself, in MuMu Player on your Windows PC, one account after another.
+No. A Discord bot for Whiteout Survival posts reminders, gift codes and calculators in a Discord server. QuorBots plays Whiteout Survival itself, in MuMu Player or LDPlayer on your Windows PC, one account after another.
 
 ## Does it work with BlueStacks, LDPlayer or on a Mac?
 
-No. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player, the free Android emulator. It makes and sizes the MuMu instances for you, so there are no emulator settings to learn.
+LDPlayer, yes; BlueStacks and a Mac, no. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player or LDPlayer 14, both free Android emulators: pick one at the top of QuorBots' Settings page, and every account plays in that one. It makes and sizes the instances for you, so there are no emulator settings to learn. Other emulators are not supported.
 
 ## Can QuorBots start a new Whiteout Survival account for me?
 
-No. The game refuses a brand-new character in an emulator and asks you to create it on your phone first. A character made on a phone logs in and plays in MuMu Player as normal.
+No. The game refuses a brand-new character in an emulator and asks you to create it on your phone first. A character made on a phone logs in and plays in MuMu Player or LDPlayer as normal.
 
 ## Will it spend my gems?
 

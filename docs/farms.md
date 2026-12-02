@@ -2,7 +2,7 @@
 
 ## Make the farms on a phone
 
-Whiteout Survival won't let a new character be made on an emulator, so make each farm on your phone first. It then signs in on MuMu Player with Facebook, Google or Google Play Games, and plays there as normal.
+Whiteout Survival won't let a new character be made on an emulator, so make each farm on your phone first. It then signs in on the emulator with Facebook, Google or Google Play Games, and plays there as normal.
 
 Several farms in several states on one login? One emulator plays them all: add an account for each in QuorBots, on the same emulator, and type each character's name in its **Character Switch** box exactly as its Chief Profile shows it. QuorBots switches to it by name before its jobs.
 

@@ -2,7 +2,7 @@
 
 ## Sign in once
 
-Open the emulator in MuMu Player, start Whiteout Survival and sign in. The first time, the game downloads close to 3 GB of its own data: let that finish.
+Open the emulator in MuMu Player or LDPlayer, start Whiteout Survival and sign in. The first time, the game downloads close to 3 GB of its own data: let that finish.
 
 ## Add an account for each character
 
